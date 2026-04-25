@@ -6,12 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "stage-1": "NEXT_PUBLIC_APP_STAGE=1 next dev",
+    "stage-2": "NEXT_PUBLIC_APP_STAGE=2 next dev",
+    "stage-3": "NEXT_PUBLIC_APP_STAGE=3 next dev",
+    "stage-4": "NEXT_PUBLIC_APP_STAGE=4 next dev"
   },
   "dependencies": {
+    "@types/leaflet": "^1.9.21",
+    "leaflet": "^1.9.4",
     "next": "16.2.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-leaflet": "^5.0.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
